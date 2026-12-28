@@ -57,6 +57,10 @@ pip install requests python-dotenv
 Run the main Python script:
 
 ```bash
+# Run directly
+python main.py
+
+# OR run as a module
 python -m src.main
 ```
 
