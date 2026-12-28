@@ -43,3 +43,6 @@ Desktop.ini
 *.tmp
 *.bak
 *.orig
+
+# VS Code
+.vscode/
